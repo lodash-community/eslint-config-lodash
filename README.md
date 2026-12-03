@@ -40,9 +40,11 @@ pnpm add -D eslint-config-lodash
 
 ## Usage
 
-Import the shareable config in your [`eslint.config.mjs`](https://eslint.org/docs/latest/use/configure/configuration-files).
+Import the shareable config in your ESLint configuration file.
 
-```javascript
+This example uses `eslint.config.ts`. For setup, see [ESLint's guide to TypeScript configuration files](https://eslint.org/docs/latest/use/configure/configuration-files#typescript-configuration-files).
+
+```typescript
 import lodash from 'eslint-config-lodash'
 
 export default [
