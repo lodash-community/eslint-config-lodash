@@ -17,6 +17,7 @@ ESLint Shareable Config for [Lodash](https://lodash.com/)
 
 - Node.js `^20.19.0 || ^22.13.0 || >=24`
 - ESLint `^10.0.0`
+- Lodash `4.x` (the version targeted by the lint rules)
 
 ## Installation
 
