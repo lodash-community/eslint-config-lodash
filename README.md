@@ -15,8 +15,8 @@ ESLint Shareable Config for [Lodash](https://lodash.com/)
 
 ## Requirements
 
-- ESLint v10
-- Node.js v20.19+ (v20), v22.13+ (v22), or v24+
+- Node.js `^20.19.0 || ^22.13.0 || >=24`
+- ESLint `^10.0.0`
 
 ## Installation
 
