@@ -43,7 +43,7 @@ Add the shareable config to your [ESLint configuration file](https://eslint.org/
 Use `eslint.config.mjs`, or use `eslint.config.js` in a project with `"type": "module"`.
 
 ```javascript
-import lodash from 'eslint-config-lodash'
+import { lodash } from 'eslint-config-lodash'
 
 export default [
   lodash
@@ -55,7 +55,7 @@ export default [
 Use `eslint.config.cjs`, or use `eslint.config.js` when `type` is `"commonjs"` or absent from `package.json`.
 
 ```javascript
-const { default: lodash } = require('eslint-config-lodash')
+const { lodash } = require('eslint-config-lodash')
 
 module.exports = [
   lodash
@@ -75,7 +75,7 @@ npm install -D jiti
 Use `eslint.config.mts`, or use `eslint.config.ts` in a project with `"type": "module"`.
 
 ```typescript
-import lodash from 'eslint-config-lodash'
+import { lodash } from 'eslint-config-lodash'
 
 export default [
   lodash
@@ -88,7 +88,7 @@ Use `eslint.config.cts`, or use `eslint.config.ts` when `type` is `"commonjs"` o
 
 ```typescript
 const { createRequire } = require('node:module')
-const { default: lodash } = createRequire(__filename)('eslint-config-lodash')
+const { lodash } = createRequire(__filename)('eslint-config-lodash')
 
 module.exports = [
   lodash

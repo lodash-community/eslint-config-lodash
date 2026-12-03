@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { ESLint } from 'eslint'
-import lodash from 'eslint-config-lodash'
+import { lodash } from 'eslint-config-lodash'
 
 test('runs both plugin presets with the shareable rule overrides', async () => {
   const eslint = new ESLint({

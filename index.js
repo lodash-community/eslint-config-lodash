@@ -1,16 +1,16 @@
 import { fixupPluginRules } from '@eslint/compat'
-import lodash from 'eslint-plugin-lodash'
+import lodashPlugin from 'eslint-plugin-lodash'
 import youDontNeedLodashUnderscore from 'eslint-plugin-you-dont-need-lodash-underscore'
 
-export default {
+export const lodash = {
   name: 'eslint-config-lodash',
   plugins: {
     // Some Lodash rules still call context.getSourceCode(), which ESLint 10 removed.
-    lodash: fixupPluginRules(lodash),
+    lodash: fixupPluginRules(lodashPlugin),
     'you-dont-need-lodash-underscore': youDontNeedLodashUnderscore
   },
   rules: {
-    ...lodash.configs.recommended.rules,
+    ...lodashPlugin.configs.recommended.rules,
     ...youDontNeedLodashUnderscore.configs.compatible.rules,
     // Allow explicit null and undefined checks. See issue #20.
     'lodash/prefer-is-nil': 'off',
