@@ -1,7 +1,6 @@
 [![npm version](https://img.shields.io/npm/v/eslint-config-lodash)](https://www.npmjs.com/package/eslint-config-lodash)
 [![lint](https://github.com/lodash-community/eslint-config-lodash/actions/workflows/lint.yml/badge.svg)](https://github.com/lodash-community/eslint-config-lodash/actions/workflows/lint.yml)
 [![test](https://github.com/lodash-community/eslint-config-lodash/actions/workflows/test.yml/badge.svg)](https://github.com/lodash-community/eslint-config-lodash/actions/workflows/test.yml)
-[![ESLint Recommended](https://img.shields.io/badge/eslint-recommended-%234B32C3)](https://github.com/eslint-recommended)
 
 # eslint-config-lodash
 
