@@ -12,13 +12,15 @@ export const lodash = {
   rules: {
     ...lodashPlugin.configs.recommended.rules,
     ...youDontNeedLodashUnderscore.configs.compatible.rules,
-    // Avoid importing a Lodash helper solely for a nullish check.
+    // Conflicts with you-dont-need-lodash-underscore/is-nil.
     'lodash/prefer-is-nil': 'off',
-    // Avoid wrapping the remaining array operations just to keep a chain in Lodash.
+    // Conflicts with you-dont-need-lodash-underscore/map.
     'lodash/prefer-lodash-chain': 'off',
-    // Avoid extra Lodash calls for operations JavaScript already provides.
+    // Conflicts with you-dont-need-lodash-underscore/map and
+    // you-dont-need-lodash-underscore/keys.
     'lodash/prefer-lodash-method': 'off',
-    // Preserve native type-check semantics, such as how typeof treats boxed primitives.
+    // Conflicts with you-dont-need-lodash-underscore/is-function and
+    // you-dont-need-lodash-underscore/is-string.
     'lodash/prefer-lodash-typecheck': 'off'
   }
 }
