@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { ESLint } from 'eslint'
-import lodash from 'eslint-config-lodash/flat'
+import lodash from 'eslint-config-lodash'
 
 test('runs both plugin presets with the shareable rule overrides', async () => {
   const eslint = new ESLint({
@@ -27,7 +27,7 @@ test('runs both plugin presets with the shareable rule overrides', async () => {
   }
 })
 
-test('supports re-enabling Lodash rules that use the old context API', async () => {
+test('supports re-enabling Lodash rules', async () => {
   const eslint = new ESLint({
     overrideConfigFile: true,
     overrideConfig: [

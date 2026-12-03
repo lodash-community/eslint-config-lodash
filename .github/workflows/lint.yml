@@ -3,35 +3,19 @@ on: [pull_request]
 jobs:
   lint:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        # https://nodejs.org/en/about/releases/
-        node-version: ['18', '20']
     steps:
     - uses: actions/checkout@v6
     - uses: actions/setup-node@v6
       with:
-        node-version: ${{ matrix.node-version }}
+        node-version-file: .nvmrc
     - run: npm ci
     - run: npm run lint
-  flat-config:
-    runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        eslint-version: ['9', '10']
-    steps:
-    - uses: actions/checkout@v6
-    - uses: actions/setup-node@v6
-      with:
-        node-version: '24'
     - name: Test the packed flat config
-      env:
-        ESLINT_VERSION: ${{ matrix.eslint-version }}
       run: |
         tarball=$(npm pack --silent --pack-destination "$RUNNER_TEMP")
         consumer="$RUNNER_TEMP/consumer"
         mkdir "$consumer"
         cp test/flat-config.test.mjs "$consumer/"
         cd "$consumer"
-        npm install "eslint@$ESLINT_VERSION" "$RUNNER_TEMP/$tarball"
+        npm install eslint@10 "$RUNNER_TEMP/$tarball"
         node --test flat-config.test.mjs

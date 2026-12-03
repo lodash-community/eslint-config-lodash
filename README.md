@@ -15,10 +15,8 @@ ESLint Shareable Config for [Lodash](https://lodash.com/)
 
 ## Requirements
 
-- Node.js v18 or later
-- ESLint v9 or v10 for flat config
-- ESLint v7.12.1 through v8 for legacy config
-- A Node.js version supported by your ESLint version
+- ESLint v10
+- Node.js v20.19+ (v20), v22.13+ (v22), or v24+
 
 ## Installation
 
@@ -42,50 +40,16 @@ pnpm add -D eslint-config-lodash
 
 ## Usage
 
-### Flat config
-
 Import the shareable config in your [`eslint.config.mjs`](https://eslint.org/docs/latest/use/configure/configuration-files).
 
 ```javascript
-import lodash from 'eslint-config-lodash/flat'
+import lodash from 'eslint-config-lodash'
 
 export default [
   lodash
 ]
 ```
 
-### Legacy config
+### Migrating from `.eslintrc`
 
-Add `lodash` to the `extends` section of your [`.eslintrc` file](https://eslint.org/docs/latest/use/configure/configuration-files-deprecated).
-
-If your package manager requires plugins to be installed directly for legacy config, install `eslint-plugin-lodash@^7.4.0` and `eslint-plugin-you-dont-need-lodash-underscore@^6.12.0` as dev dependencies.
-
-JavaScript:
-
-```javascript
-module.exports = {
-  extends: [
-    'lodash'
-    // add other rulesets here if needed
-  ]
-}
-```
-
-YAML:
-
-```yaml
-extends:
-  - lodash
-  # add other rulesets here if needed
-```
-
-JSON:
-
-```jsonc
-{
-  "extends": [
-    "lodash"
-    // add other rulesets here if needed
-  ]
-}
-```
+Upgrade to ESLint v10 and replace `extends: ['lodash']` with the import shown above. Migrate any additional settings from your `.eslintrc` using the [ESLint configuration migration guide](https://eslint.org/docs/latest/use/configure/migration-guide).
