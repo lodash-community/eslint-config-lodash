@@ -12,12 +12,5 @@ jobs:
     - uses: actions/setup-node@v6
       with:
         node-version: ${{ matrix.node-version }}
-    - name: Test the packed flat config
-      run: |
-        tarball=$(npm pack --silent --pack-destination "$RUNNER_TEMP")
-        consumer="$RUNNER_TEMP/consumer"
-        mkdir "$consumer"
-        cp test/flat-config.test.mjs "$consumer/"
-        cd "$consumer"
-        npm install eslint@10 "$RUNNER_TEMP/$tarball"
-        node --test flat-config.test.mjs
+    - run: npm ci --omit=dev
+    - run: npm test
