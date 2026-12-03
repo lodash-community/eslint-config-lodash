@@ -1,25 +1,19 @@
-[![npm version](https://badge.fury.io/js/eslint-config-lodash.svg)](https://badge.fury.io/js/eslint-config-lodash)
+[![npm version](https://img.shields.io/npm/v/eslint-config-lodash)](https://www.npmjs.com/package/eslint-config-lodash)
 [![lint](https://github.com/lodash-community/eslint-config-lodash/actions/workflows/lint.yml/badge.svg)](https://github.com/lodash-community/eslint-config-lodash/actions/workflows/lint.yml)
+[![test](https://github.com/lodash-community/eslint-config-lodash/actions/workflows/test.yml/badge.svg)](https://github.com/lodash-community/eslint-config-lodash/actions/workflows/test.yml)
 [![ESLint Recommended](https://img.shields.io/badge/eslint-recommended-%234B32C3)](https://github.com/eslint-recommended)
 
 # eslint-config-lodash
 
-ESLint Shareable Config for [Lodash](https://lodash.com/)
+ESLint flat config for [Lodash](https://lodash.com/)
 
-## Overview
-
-`eslint-config-lodash` is using following configurations and plugins.
-
-- [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash)
-- [eslint-plugin-you-dont-need-lodash-underscore](https://www.npmjs.com/package/eslint-plugin-you-dont-need-lodash-underscore)
-
-## Requirements
+## ✅ Requirements
 
 - Node.js `^20.19.0 || ^22.13.0 || >=24`
 - ESLint `^10.0.0`
 - Lodash `4.x` (the version targeted by the lint rules)
 
-## Installation
+## ⬇️ Installation
 
 npm:
 
@@ -39,7 +33,7 @@ pnpm:
 pnpm add -D eslint-config-lodash
 ```
 
-## Usage
+## ⚙️ Configuration files
 
 Import the shareable config in your ESLint configuration file.
 
@@ -52,3 +46,16 @@ export default [
   lodash
 ]
 ```
+
+## 📖 Usage
+
+Run ESLint from your project root.
+
+```sh
+npx eslint .
+```
+
+## 🧩 Included configs and plugins
+
+- Recommended rules for Lodash usage. [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash)
+- Suggestions for native alternatives to Lodash and Underscore methods. [eslint-plugin-you-dont-need-lodash-underscore](https://www.npmjs.com/package/eslint-plugin-you-dont-need-lodash-underscore)
