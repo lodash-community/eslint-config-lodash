@@ -6,6 +6,11 @@
 
 ESLint flat config for [Lodash](https://lodash.com/)
 
+## 💡 Concept
+
+- Builds on the recommended configuration from [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash).
+- Prefers native JavaScript APIs where a suitable alternative to Lodash exists.
+
 ## ✅ Requirements
 
 - Node.js `^20.19.0 || ^22.13.0 || >=24`
