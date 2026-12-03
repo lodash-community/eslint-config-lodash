@@ -12,13 +12,13 @@ export const lodash = {
   rules: {
     ...lodashPlugin.configs.recommended.rules,
     ...youDontNeedLodashUnderscore.configs.compatible.rules,
-    // Allow explicit null and undefined checks. See issue #20.
+    // Avoid importing a Lodash helper solely for a nullish check.
     'lodash/prefer-is-nil': 'off',
-    // Allow chains that mix Lodash and native methods.
+    // Avoid wrapping the remaining array operations just to keep a chain in Lodash.
     'lodash/prefer-lodash-chain': 'off',
-    // Allow native methods such as Array.prototype.map and Object.keys.
+    // Avoid extra Lodash calls for operations JavaScript already provides.
     'lodash/prefer-lodash-method': 'off',
-    // Allow type checks with typeof and instanceof.
+    // Preserve native type-check semantics, such as how typeof treats boxed primitives.
     'lodash/prefer-lodash-typecheck': 'off'
   }
 }
