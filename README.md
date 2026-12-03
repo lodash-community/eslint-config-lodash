@@ -105,5 +105,5 @@ npx eslint .
 
 ## 🧩 Included configs and plugins
 
-- Recommended rules for Lodash usage. [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash)
-- Suggestions for native alternatives to Lodash and Underscore methods. [eslint-plugin-you-dont-need-lodash-underscore](https://www.npmjs.com/package/eslint-plugin-you-dont-need-lodash-underscore)
+- [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash) — Recommended rules for Lodash usage.
+- [eslint-plugin-you-dont-need-lodash-underscore](https://www.npmjs.com/package/eslint-plugin-you-dont-need-lodash-underscore) — Suggestions for native alternatives to Lodash and Underscore methods.
