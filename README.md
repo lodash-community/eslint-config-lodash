@@ -16,7 +16,9 @@ ESLint Shareable Config for [Lodash](https://lodash.com/)
 ## Requirements
 
 - Node.js v18 or later
-- ESLint v7/v8
+- ESLint v9 or v10 for flat config
+- ESLint v7.12.1 through v8 for legacy config
+- A Node.js version supported by your ESLint version
 
 ## Installation
 
@@ -40,7 +42,23 @@ pnpm add -D eslint-config-lodash
 
 ## Usage
 
-Add `lodash` to the `extends` section of your [ESLint configuration file](https://eslint.org/docs/latest/use/configure/configuration-files-deprecated).
+### Flat config
+
+Import the shareable config in your [`eslint.config.mjs`](https://eslint.org/docs/latest/use/configure/configuration-files).
+
+```javascript
+import lodash from 'eslint-config-lodash/flat'
+
+export default [
+  lodash
+]
+```
+
+### Legacy config
+
+Add `lodash` to the `extends` section of your [`.eslintrc` file](https://eslint.org/docs/latest/use/configure/configuration-files-deprecated).
+
+If your package manager requires plugins to be installed directly for legacy config, install `eslint-plugin-lodash@^7.4.0` and `eslint-plugin-you-dont-need-lodash-underscore@^6.12.0` as dev dependencies.
 
 JavaScript:
 
