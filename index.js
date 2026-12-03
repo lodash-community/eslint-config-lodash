@@ -12,9 +12,13 @@ export default {
   rules: {
     ...lodash.configs.recommended.rules,
     ...youDontNeedLodashUnderscore.configs.compatible.rules,
+    // Allow explicit null and undefined checks. See issue #20.
     'lodash/prefer-is-nil': 'off',
+    // Allow chains that mix Lodash and native methods.
     'lodash/prefer-lodash-chain': 'off',
+    // Allow native methods such as Array.prototype.map and Object.keys.
     'lodash/prefer-lodash-method': 'off',
+    // Allow type checks with typeof and instanceof.
     'lodash/prefer-lodash-typecheck': 'off'
   }
 }
