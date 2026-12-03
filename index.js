@@ -16,11 +16,9 @@ export const lodash = {
     'lodash/prefer-is-nil': 'off',
     // Conflicts with you-dont-need-lodash-underscore/map.
     'lodash/prefer-lodash-chain': 'off',
-    // Conflicts with you-dont-need-lodash-underscore/map and
-    // you-dont-need-lodash-underscore/keys.
+    // Conflicts with you-dont-need-lodash-underscore/map and you-dont-need-lodash-underscore/keys.
     'lodash/prefer-lodash-method': 'off',
-    // Conflicts with you-dont-need-lodash-underscore/is-function and
-    // you-dont-need-lodash-underscore/is-string.
+    // Conflicts with you-dont-need-lodash-underscore/is-function and you-dont-need-lodash-underscore/is-string.
     'lodash/prefer-lodash-typecheck': 'off'
   }
 }
