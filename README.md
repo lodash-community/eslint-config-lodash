@@ -6,7 +6,7 @@
 
 ESLint flat config for [Lodash](https://lodash.com/)
 
-## 💡 Concept
+## ✨ Concept
 
 - Builds on the recommended configuration from [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash).
 - Prefers native JavaScript APIs where a suitable alternative to Lodash exists.
