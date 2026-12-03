@@ -3,11 +3,15 @@ on: [pull_request]
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: ['20.19.0', '22.13.0', '24.0.0']
     steps:
     - uses: actions/checkout@v6
     - uses: actions/setup-node@v6
       with:
-        node-version-file: .nvmrc
+        node-version: ${{ matrix.node-version }}
     - name: Test the packed flat config
       run: |
         tarball=$(npm pack --silent --pack-destination "$RUNNER_TEMP")
