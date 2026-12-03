@@ -52,7 +52,3 @@ export default [
   lodash
 ]
 ```
-
-### Migrating from `.eslintrc`
-
-Upgrade to ESLint v10 and replace `extends: ['lodash']` with the import shown above. Migrate any additional settings from your `.eslintrc` using the [ESLint configuration migration guide](https://eslint.org/docs/latest/use/configure/migration-guide).
