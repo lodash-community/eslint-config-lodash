@@ -14,7 +14,7 @@
     ".": "./index.js"
   },
   "engines": {
-    "node": "^20.19.0 || ^22.13.0 || >=24"
+    "node": "^22.13.0 || >=24"
   },
   "devDependencies": {
     "@munierujp/eslint-config": "33.0.0",
