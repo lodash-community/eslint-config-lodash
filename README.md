@@ -13,7 +13,7 @@ ESLint flat config for [Lodash](https://lodash.com/)
 
 ## ✅ Requirements
 
-- Node.js `^20.19.0 || ^22.13.0 || >=24`
+- Node.js `^22.13.0 || >=24`
 - ESLint `^10.0.0`
 - Lodash `4.x` (the version targeted by the lint rules)
 
