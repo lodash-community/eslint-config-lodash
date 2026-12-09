@@ -3,6 +3,7 @@
   "version": "5.0.0",
   "description": "ESLint Shareable Config for Lodash",
   "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
     "lint": "eslint .",
     "test": "node --test"
   },
@@ -18,7 +19,8 @@
   },
   "devDependencies": {
     "@munierujp/eslint-config": "33.1.0",
-    "eslint": "10.16.0"
+    "eslint": "10.16.0",
+    "secretlint": "14.1.0"
   },
   "dependencies": {
     "@eslint/compat": "^2.1.1",
