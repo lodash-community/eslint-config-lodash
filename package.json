@@ -15,7 +15,7 @@
   "exports": {
     ".": "./index.js"
   },
-  "packageManager": "npm@11.21.3",
+  "packageManager": "npm@12.2.3",
   "engines": {
     "node": "^22.13.0 || >=24"
   },
