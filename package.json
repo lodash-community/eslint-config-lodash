@@ -34,7 +34,7 @@
   "devDependencies": {
     "@munierujp/eslint-config": "33.1.0",
     "eslint": "10.17.0",
-    "lockfile-lint": "5.1.1",
+    "lockfile-lint": "5.1.2",
     "secretlint": "15.4.0"
   },
   "dependencies": {
